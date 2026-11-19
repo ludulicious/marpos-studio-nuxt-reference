@@ -9,7 +9,7 @@ categories: ["workflow"]
 tags: ["planning", "drafts"]
 featured: false
 readingMinutes: 2
-hero: {"src": "/images/library/the-green-valley.jpeg", "alt": "A sunny green valley with grazing sheep, a small pond, and forested hills under a clear blue sky."}
+hero: {"src": "/src/assets/images/library/the-green-valley.jpeg", "alt": "A sunny green valley with grazing sheep, a small pond, and forested hills under a clear blue sky."}
 chapter: 10
 videos: []
 ---

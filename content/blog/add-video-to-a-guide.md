@@ -9,7 +9,7 @@ categories: ["editing", "workflow"]
 tags: ["media", "user manual"]
 featured: false
 readingMinutes: 4
-hero: {"src": "/images/library/coffee-at-the-desk.jpg", "alt": "Close-up shot of a textured glass mug filled with foamy, creamy coffee or milk tea, sitting on a white office desk with an office interior and computer monitor softly blurred in the background."}
+hero: {"src": "/src/assets/images/library/coffee-at-the-desk.jpg", "alt": "Close-up shot of a textured glass mug filled with foamy, creamy coffee or milk tea, sitting on a white office desk with an office interior and computer monitor softly blurred in the background."}
 chapter: 4
 videos: []
 ---

@@ -9,7 +9,7 @@ categories: ["workflow"]
 tags: ["preview", "editing"]
 featured: true
 readingMinutes: 3
-hero: {"src": "/images/library/reflections-at-the-stepwell.jpeg", "alt": "An ancient pond with stone steps reflects a small pavilion, pillared structures, and rocky hills. The calm water mirrors the dramatic cloud-filled sky, creating a balanced composition of historic architecture and natural scenery. Location: Hampi, Karnataka."}
+hero: {"src": "/src/assets/images/library/reflections-at-the-stepwell.jpeg", "alt": "An ancient pond with stone steps reflects a small pavilion, pillared structures, and rocky hills. The calm water mirrors the dramatic cloud-filled sky, creating a balanced composition of historic architecture and natural scenery. Location: Hampi, Karnataka."}
 chapter: 5
 videos: []
 ---
@@ -33,6 +33,6 @@ Check the page at a comfortable reading width, then try a narrow window. Long ti
 
 Use **Browse site** to inspect the saved website separately. Return to the manual list to check the summary and date, and open the contributor link to confirm the byline.
 
-![An ancient pond with stone steps reflects a small pavilion, pillared structures, and rocky hills. The calm water mirrors the dramatic cloud-filled sky, creating a balanced composition of historic architecture and natural scenery. Location: Hampi, Karnataka.](/images/library/reflections-at-the-stepwell.jpeg)
+![An ancient pond with stone steps reflects a small pavilion, pillared structures, and rocky hills. The calm water mirrors the dramatic cloud-filled sky, creating a balanced composition of historic architecture and natural scenery. Location: Hampi, Karnataka.](/src/assets/images/library/reflections-at-the-stepwell.jpeg)
 
 A successful preview is a useful check, but the production build still needs to pass before deployment.

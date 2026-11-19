@@ -1,3 +1,4 @@
+import { fileURLToPath } from "node:url";
 import { sitePath } from "./shared/utils/site-path";
 
 const baseURL = process.env.NUXT_APP_BASE_URL || "/";
@@ -42,5 +43,10 @@ export default defineNuxtConfig({
       ],
     },
   },
-  image: { quality: 75, domains: ["i.ytimg.com"] },
+  image: {
+    // IPX reads from here and Nuxt publishes the same files for direct downloads.
+    dirs: [fileURLToPath(new URL("./src/assets", import.meta.url))],
+    quality: 75,
+    domains: ["i.ytimg.com"],
+  },
 });

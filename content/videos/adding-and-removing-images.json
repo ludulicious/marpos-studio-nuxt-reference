@@ -12,7 +12,7 @@
   "description": "Explore WordPress image blocks, captions, and alternative text. Use the surrounding Marpos guide to choose a local photo and describe it for your readers.",
   "lesson": "write-accessible-image-details",
   "image": {
-    "src": "/images/library/adding-and-removing-images.jpg",
+    "src": "/src/assets/images/library/adding-and-removing-images.jpg",
     "alt": "Video lesson: Working with images and alt text"
   },
   "categories": [

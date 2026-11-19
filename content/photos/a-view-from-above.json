@@ -11,7 +11,7 @@
   "height": 1024,
   "changes": "Resized by WordPress; displayed with a crop in previews.",
   "image": {
-    "src": "/images/library/a-view-from-above.jpg",
+    "src": "/src/assets/images/library/a-view-from-above.jpg",
     "alt": "A sweeping mountain vista overlooks a sprawling valley city, with green forested hills in front, distant cloud-lined peaks, and a clear blue sky."
   },
   "categories": [

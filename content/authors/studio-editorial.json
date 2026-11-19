@@ -4,7 +4,7 @@
   "role": "Content editor",
   "bio": "Emma turns early ideas into clear, useful stories. She writes about everyday editing, finding the right image, and building a publishing routine that feels natural.",
   "avatar": {
-    "src": "/images/authors/emma-de-vries.webp",
+    "src": "/src/assets/images/authors/emma-de-vries.webp",
     "alt": "A smiling woman with dark hair wearing a red top."
   }
 }

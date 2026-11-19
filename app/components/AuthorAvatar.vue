@@ -11,7 +11,7 @@ withDefaults(
   <NuxtImg
     v-if="author.avatar"
     class="author-avatar"
-    :src="author.avatar.src"
+    :src="publicImagePath(author.avatar.src)"
     :alt="author.avatar.alt"
     :width="size"
     :height="size"

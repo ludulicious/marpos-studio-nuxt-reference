@@ -12,7 +12,7 @@
   "description": "An introduction to blocks and the WordPress editor. The video provides CMS context; the written chapter explains how to edit in Marpos Studio.",
   "lesson": "your-first-edit",
   "image": {
-    "src": "/images/library/publishing-with-blocks.jpg",
+    "src": "/src/assets/images/library/publishing-with-blocks.jpg",
     "alt": "Video lesson: Getting to know the block editor"
   },
   "categories": [

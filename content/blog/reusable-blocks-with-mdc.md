@@ -9,7 +9,7 @@ categories: ["editing", "nuxt"]
 tags: ["MDC", "content editing"]
 featured: false
 readingMinutes: 3
-hero: {"src": "/images/library/the-stone-pavilion.jpeg", "alt": "An intricately carved stone pavilion showcases ornate pillars, sculpted figures, and detailed granite reliefs. Warm sunlight highlights the craftsmanship of this historic Vijayanagara-era architecture against the blue sky. Location: Hampi, Karnataka."}
+hero: {"src": "/src/assets/images/library/the-stone-pavilion.jpeg", "alt": "An intricately carved stone pavilion showcases ornate pillars, sculpted figures, and detailed granite reliefs. Warm sunlight highlights the craftsmanship of this historic Vijayanagara-era architecture against the blue sky. Location: Hampi, Karnataka."}
 relatedPosts: ["your-first-edit", "richer-stories-with-mdc"]
 chapter: 7
 videos: []
@@ -40,7 +40,7 @@ The website connects the callout tag to a reusable Nuxt Content component. Autho
 
 Compare this with [the named-slot example](/blog/richer-stories-with-mdc/), which uses named Markdown slots. Both approaches use the same author, topic, related-story, preview, and publishing fields.
 
-![An intricately carved stone pavilion showcases ornate pillars, sculpted figures, and detailed granite reliefs. Warm sunlight highlights the craftsmanship of this historic Vijayanagara-era architecture against the blue sky. Location: Hampi, Karnataka.](/images/library/the-stone-pavilion.jpeg)
+![An intricately carved stone pavilion showcases ornate pillars, sculpted figures, and detailed granite reliefs. Warm sunlight highlights the craftsmanship of this historic Vijayanagara-era architecture against the blue sky. Location: Hampi, Karnataka.](/src/assets/images/library/the-stone-pavilion.jpeg)
 
 ::callout{title="Configuratie" tone="warning" :compact="false"}
 

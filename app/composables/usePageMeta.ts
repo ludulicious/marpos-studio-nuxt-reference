@@ -22,7 +22,10 @@ export function usePageMeta(
     ogDescription: () => page()?.description,
     ogImage: () =>
       absoluteUrl(
-        page()?.hero?.src ?? "/images/library/the-bright-meeting-room.jpg",
+        publicImagePath(
+          page()?.hero?.src ??
+            "/src/assets/images/library/the-bright-meeting-room.jpg",
+        ),
       ),
     ogUrl: () => absoluteUrl(route.path),
     ogType: "website",

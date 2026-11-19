@@ -9,7 +9,7 @@ categories: ["editing", "workflow"]
 tags: ["Markdown", "getting started"]
 featured: true
 readingMinutes: 4
-hero: {"src": "/images/library/the-bright-meeting-room.jpg", "alt": "Modern glass-walled office with a wooden desk, open laptop, two bright yellow chairs, and potted plants. Minimalist and vibrant ambiance."}
+hero: {"src": "/src/assets/images/library/the-bright-meeting-room.jpg", "alt": "Modern glass-walled office with a wooden desk, open laptop, two bright yellow chairs, and potted plants. Minimalist and vibrant ambiance."}
 relatedPosts: ["preview-with-confidence", "review-before-publishing"]
 updatedDate: "2026-10-25"
 chapter: 1

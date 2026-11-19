@@ -6,7 +6,7 @@ Follow the current [Marpos Studio integration documentation](https://github.com/
 
 ## Run locally
 
-Use Node 22.22.3+ (or a compatible Node 24/26 release) and npm 10. `.nvmrc` selects the latest Node 22 release.
+Use Node 26 and npm 11. Run `nvm use` to select Node 26 from `.nvmrc`.
 
 ```sh
 npm ci
@@ -71,6 +71,8 @@ Page bodies use `ContentRenderer`. New ordinary pages are rendered by the catch-
 - Chapter 7 demonstrates scalar callout properties, tones, spacing and Markdown content.
 - Chapter 8 demonstrates named MDC slots and page-specific `studio.blocks` editing tabs.
 - `studio.images.json` exposes compact, normal and wide image formats. `ProseImg.vue` renders these saved MDC attributes and custom widths responsively.
+
+Use Marpos Studio 0.5.0 or later. The root `.navigation.yml` sets `studio.mediaRoot` to `src/assets`. The photo and video libraries save images and thumbnails under `src/assets/images/library`. Studio stores repository paths such as `/src/assets/images/library/example.jpg` in content. Nuxt reads the same files for optimized images and serves originals at `/images/library/example.jpg` for downloads and social previews.
 
 The Nuxt apps `vdzmediation` and `amstelgospelchoir` informed the collection/editor setup, media schemas and block-tab pattern. This reference has no external CMS, mail service, or account requirement.
 

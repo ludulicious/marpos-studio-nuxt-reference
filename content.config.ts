@@ -1,7 +1,7 @@
 import { defineCollection, defineContentConfig, z } from "@nuxt/content";
 
 const image = z.object({
-  src: z.string().startsWith("/images/").editor({ input: "media" }),
+  src: z.string().startsWith("/src/assets/images/").editor({ input: "media" }),
   alt: z
     .string()
     .min(1)

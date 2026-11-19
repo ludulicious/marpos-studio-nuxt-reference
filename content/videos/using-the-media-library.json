@@ -12,7 +12,7 @@
   "description": "Navigate the WordPress media library, organize uploads, and add useful image details. Follow the written chapter for the corresponding Marpos Studio workflow.",
   "lesson": "manage-your-media-library",
   "image": {
-    "src": "/images/library/using-the-media-library.jpg",
+    "src": "/src/assets/images/library/using-the-media-library.jpg",
     "alt": "Video lesson: Using the media library"
   },
   "categories": [

@@ -9,7 +9,7 @@ categories: ["editing"]
 tags: ["accessibility", "media"]
 featured: false
 readingMinutes: 3
-hero: {"src": "/images/library/light-through-the-trees.jpg", "alt": "Evening sunlight shining through a small forest of green trees."}
+hero: {"src": "/src/assets/images/library/light-through-the-trees.jpg", "alt": "Evening sunlight shining through a small forest of green trees."}
 chapter: 3
 videos: ["adding-and-removing-images"]
 ---
@@ -21,12 +21,12 @@ Use the [media library](/library/) to choose a photograph that supports the page
 ## Add the image and description
 
 1. Open a chapter’s **Details** in Marpos Studio.
-2. In **hero**, select a local image or paste its `/images/library/...` path into **src**.
+2. In **hero**, select a local image or paste its `/src/assets/images/library/...` path into **src**.
 3. In **alt**, describe what matters to someone reading this chapter. This reference requires non-empty alternative text for hero images.
 4. To insert a body image, use the visual editor’s image support, or add ordinary Markdown in source.
 
 ```md
-![Sunlight filters through green trees beside a forest path.](/images/library/light-through-the-trees.jpg)
+![Sunlight filters through green trees beside a forest path.](/src/assets/images/library/light-through-the-trees.jpg)
 ```
 
 ## Write for the context

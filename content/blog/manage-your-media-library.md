@@ -9,7 +9,7 @@ categories: ["editing", "workflow"]
 tags: ["media", "user manual"]
 featured: false
 readingMinutes: 4
-hero: {"src": "/images/library/a-little-time-to-write.jpg", "alt": "Wooden hourglass with pink sand beside a wooden pen holder on a desk."}
+hero: {"src": "/src/assets/images/library/a-little-time-to-write.jpg", "alt": "Wooden hourglass with pink sand beside a wooden pen holder on a desk."}
 chapter: 2
 videos: ["using-the-media-library"]
 ---
@@ -32,7 +32,7 @@ Open the [media library](/library/). The reference includes 24 CC0 photographs a
 3. Put the path in **src** and write context-specific **alt** text. You can also select the existing local file through Studio’s media workflow.
 4. Save the edit and open **Preview this page**. Check the crop on the chapter and the manual list.
 
-For example, `/images/library/light-through-the-trees.jpg` points to a real local photograph. These paths stay relative to the website’s public folder; do not add the GitHub Pages repository prefix to content fields.
+For example, `/src/assets/images/library/light-through-the-trees.jpg` is the path Marpos Studio saves for a local photograph. Nuxt serves it at `/images/library/light-through-the-trees.jpg` and applies the deployment base when it renders the site.
 
 ## Keep a record of the source
 

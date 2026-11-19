@@ -9,7 +9,7 @@ categories: ["nuxt", "editing"]
 tags: ["Nuxt Content", "MDC", "publishing"]
 featured: false
 readingMinutes: 4
-hero: {"src": "/images/library/room-to-grow.jpg", "alt": "Close-up shot of a small potted succulent plant with fleshy green leaves in a white ceramic pot, set on an office desk with a softly blurred office interior in the background."}
+hero: {"src": "/src/assets/images/library/room-to-grow.jpg", "alt": "Close-up shot of a small potted succulent plant with fleshy green leaves in a white ceramic pot, set on an office desk with a softly blurred office interior in the background."}
 relatedPosts: ["your-first-edit", "review-before-publishing"]
 chapter: 8
 videos: []
@@ -38,7 +38,7 @@ The title, description, author, topics, and related chapters use the same fields
 
 In Marpos Studio, use the **Story** and **Review checklist** tabs to edit each section. Preview the page, save, and reopen it to check both slots survive the round trip.
 
-![A small plant on an office desk.](/images/library/room-to-grow.jpg){size="compact"}
+![A small plant on an office desk.](/src/assets/images/library/room-to-grow.jpg){size="compact"}
 
 #checklist
 

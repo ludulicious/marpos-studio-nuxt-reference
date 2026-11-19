@@ -11,7 +11,7 @@
   "height": 1024,
   "changes": "Resized by WordPress; displayed with a crop in previews.",
   "image": {
-    "src": "/images/library/carved-in-stone.jpeg",
+    "src": "/src/assets/images/library/carved-in-stone.jpeg",
     "alt": "A beautiful view of the Sun Temple’s intricately carved entrance, featuring ornate stone pillars, detailed sculptures, and symmetrical architecture under a clear blue sky. Location: Sun Temple, Modhera, Mehsana district, Gujarat."
   },
   "categories": [

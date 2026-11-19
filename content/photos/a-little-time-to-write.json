@@ -11,7 +11,7 @@
   "height": 768,
   "changes": "Resized by WordPress; displayed with a crop in previews.",
   "image": {
-    "src": "/images/library/a-little-time-to-write.jpg",
+    "src": "/src/assets/images/library/a-little-time-to-write.jpg",
     "alt": "Wooden hourglass with pink sand beside a wooden pen holder on a desk."
   },
   "categories": [
@@ -21,7 +21,7 @@
   "visible": true,
   "order": 1024,
   "thumbnail": {
-    "src": "/images/library/a-little-time-to-write-thumbnail-649e1e3474b9b542.jpg",
+    "src": "/src/assets/images/library/a-little-time-to-write-thumbnail-649e1e3474b9b542.jpg",
     "alt": "Wooden hourglass with pink sand beside a wooden pen holder on a desk."
   }
 }

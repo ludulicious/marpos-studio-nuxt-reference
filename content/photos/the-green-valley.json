@@ -11,7 +11,7 @@
   "height": 1024,
   "changes": "Resized by WordPress; displayed with a crop in previews.",
   "image": {
-    "src": "/images/library/the-green-valley.jpeg",
+    "src": "/src/assets/images/library/the-green-valley.jpeg",
     "alt": "A sunny green valley with grazing sheep, a small pond, and forested hills under a clear blue sky."
   },
   "categories": [

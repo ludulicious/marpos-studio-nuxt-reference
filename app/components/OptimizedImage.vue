@@ -14,7 +14,7 @@ withDefaults(
 </script>
 <template>
   <NuxtImg
-    :src="src"
+    :src="publicImagePath(src)"
     :alt="alt"
     :width="width"
     :height="height"

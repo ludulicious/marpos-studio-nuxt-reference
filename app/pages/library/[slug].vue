@@ -86,7 +86,7 @@ usePageMeta(() =>
           <a :href="item.sourceUrl">View original source ↗</a>
         </p>
         <template v-if="item.kind === 'photo'"
-          ><a class="button" :href="sitePath(item.src)" download
+          ><a class="button" :href="sitePath(publicImagePath(item.src))" download
             >Download photo ↓</a
           ><button
             type="button"

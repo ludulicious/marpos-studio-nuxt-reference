@@ -126,7 +126,12 @@ test("media visibility, previews, local images and attribution survive generatio
       .filter(Boolean)
       .map(JSON.parse)) {
       assert.ok(image.alt, item.slug);
-      assert.ok(existsSync(join("public", image.src)), image.src);
+      assert.ok(image.src.startsWith("/src/assets/images/"), image.src);
+      const source = readFileSync(join(".", image.src));
+      const original = readFileSync(
+        join(output, image.src.slice("/src/assets".length)),
+      );
+      assert.deepEqual(original, source, image.src);
     }
   }
 });

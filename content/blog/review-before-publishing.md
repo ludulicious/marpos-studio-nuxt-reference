@@ -9,7 +9,7 @@ categories: ["workflow"]
 tags: ["review", "publishing"]
 featured: true
 readingMinutes: 5
-hero: {"src": "/images/library/an-open-workspace.jpg", "alt": "Spacious office with white desks and gray office chairs arranged in rows. Large windows with blinds allow natural light. Calm, modern atmosphere."}
+hero: {"src": "/src/assets/images/library/an-open-workspace.jpg", "alt": "Spacious office with white desks and gray office chairs arranged in rows. Large windows with blinds allow natural light. Calm, modern atmosphere."}
 chapter: 6
 videos: []
 ---
